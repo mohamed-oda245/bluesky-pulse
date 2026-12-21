@@ -1,0 +1,108 @@
+{
+ "window": {
+  "start": "2026-12-20T22:47:00Z",
+  "end": "2026-12-21T10:47:00Z"
+ },
+ "slice_minutes": 15.0,
+ "queries": [
+  "\"AI agents\"",
+  "\"prompt engineering\"",
+  "\"vibe coding\"",
+  "\"AI engineer\"",
+  "agentic",
+  "\"fine-tuning\"",
+  "LLM",
+  "RAG"
+ ],
+ "requests": {
+  "n": 384,
+  "err": 0
+ },
+ "slices_total": 384,
+ "slices_complete": 384,
+ "posts": 1478,
+ "accounts": 1125,
+ "posts_per_account_mean": 1.314,
+ "accounts_with_one_post": 956,
+ "share_from_top_10_accounts": 0.0758,
+ "gini_posts_per_account": 0.2184,
+ "posts_per_query": {
+  "LLM": 702,
+  "\"AI agents\"": 461,
+  "RAG": 129,
+  "agentic": 114,
+  "\"vibe coding\"": 37,
+  "\"fine-tuning\"": 24,
+  "\"prompt engineering\"": 6,
+  "\"AI engineer\"": 5
+ },
+ "link_dump_posts": 116,
+ "link_dump_share": 0.0785,
+ "langs_top": {
+  "en": 1471,
+  "en-US": 4,
+  "en-UK": 2,
+  "de": 1
+ },
+ "posts_with_zero_likes": 777,
+ "share_zero_likes": 0.5257,
+ "total_likes": 5671,
+ "share_likes_top_1pct_posts": 0.3421,
+ "median_likes": 0.0,
+ "top_engagement_posts": [
+  {
+   "handle": "segyges.bsky.social",
+   "created_at": "2026-12-21T02:58:31.633Z",
+   "eng": 437,
+   "text": "a modern LLM cerca 2026 comes stock somewhere between a pit bull, a golden retriever and shih tzu. zero of them are wolves. we lack the vocabulary to explain th"
+  },
+  {
+   "handle": "softtail65.bsky.social",
+   "created_at": "2026-12-21T04:30:23.221Z",
+   "eng": 337,
+   "text": "Frankie Valli, lead singer of The Four Seasons and inspiration behind \"Jersey Boys\" has died at age 92. \nwww.hollywoodreporter.com/music/music-..."
+  },
+  {
+   "handle": "desiderratum.bsky.social",
+   "created_at": "2026-12-20T23:32:33.129Z",
+   "eng": 232,
+   "text": "This feels like big @colin-fraser.net vindication (a lot of the spooky LLM-behavior is essentially just roleplay)"
+  },
+  {
+   "handle": "brunodias.dev",
+   "created_at": "2026-12-20T23:32:14.130Z",
+   "eng": 207,
+   "text": "a lotta people desperately want to believe there's a magic box that can tell them definitively if something is LLM-generated or not and if you tell them there i"
+  },
+  {
+   "handle": "drewharwell.com",
+   "created_at": "2026-12-21T04:09:06.606Z",
+   "eng": 189,
+   "text": "Some AI agents with too much aimless runtime started failing core tasks and babbling uselessly. We used to just call these bugs"
+  }
+ ],
+ "near_dup": {
+  "fingerprinted": 1448,
+  "candidate_pairs": 143,
+  "pairs_ge_threshold": 93,
+  "threshold": 0.7,
+  "clusters": 17,
+  "posts_in_clusters": 56,
+  "share_in_clusters": 0.0387,
+  "exact_duplicate_posts": 50,
+  "jac_hist": {
+   "0.0-0.1": 0,
+   "0.1-0.2": 0,
+   "0.2-0.3": 2,
+   "0.3-0.4": 2,
+   "0.4-0.5": 14,
+   "0.5-0.6": 18,
+   "0.6-0.7": 14,
+   "0.7-0.8": 19,
+   "0.8-0.9": 0,
+   "0.9-1.0": 74
+  },
+  "median_minutes_to_copy": 60.4,
+  "copies_observed": 39
+ }
+}

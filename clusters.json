@@ -1,0 +1,318 @@
+[
+ {
+  "size": 9,
+  "accounts": 9,
+  "first": "2026-12-21T02:11:55.644Z",
+  "first_uri": "at://did:plc:iqfdqthkrvhigvy2hht3hprz/app.bsky.feed.post/3n55hkw6e4c27",
+  "first_handle": "big-steppa.bsky.social",
+  "text": "“OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’ “",
+  "spread_minutes": [
+   0.0,
+   8.4,
+   10.9,
+   11.6,
+   12.1,
+   13.4,
+   158.4,
+   168.0,
+   260.9
+  ],
+  "uris": [
+   "at://did:plc:iqfdqthkrvhigvy2hht3hprz/app.bsky.feed.post/3n55hkw6e4c27",
+   "at://did:plc:ubcgpac7q3yjy7i4aupmlqel/app.bsky.feed.post/3n55hzzl53k2a",
+   "at://did:plc:yscpb2y2mx6b3n3jxf3whaxe/app.bsky.feed.post/3n55i6ekqdc2a",
+   "at://did:plc:qq6ikbc3wl67icwyst3f5hpr/app.bsky.feed.post/3n55i7pxjqc2a",
+   "at://did:plc:7hebxakn5pq7herwdpieb6oc/app.bsky.feed.post/3n55iame6v22a",
+   "at://did:plc:uerb3slnd2wmsream6cwnvfy/app.bsky.feed.post/3n55icveya22f",
+   "at://did:plc:xqyzboctuot44k3rzf4usdef/app.bsky.feed.post/3n55qg36tm22v",
+   "at://did:plc:gmca6pg6uoht3g6oxokl6a57/app.bsky.feed.post/3n55qxdfx6s27",
+   "at://did:plc:3vzepxfspt7bztrb56sj5p3n/app.bsky.feed.post/3n55w5emnqs2k"
+  ]
+ },
+ {
+  "size": 7,
+  "accounts": 7,
+  "first": "2026-12-21T04:16:25.311Z",
+  "first_uri": "at://did:plc:rody5m6dpzuovd2wdrzsj2f7/app.bsky.feed.post/3n55ojjsjrc2x",
+  "first_handle": "lunalore.bsky.social",
+  "text": "Damn.\n\nwww.hollywoodreporter.com/music/music-...",
+  "spread_minutes": [
+   0.0,
+   28.6,
+   32.6,
+   36.9,
+   47.3,
+   60.4,
+   115.1
+  ],
+  "uris": [
+   "at://did:plc:rody5m6dpzuovd2wdrzsj2f7/app.bsky.feed.post/3n55ojjsjrc2x",
+   "at://did:plc:2efrqkrjp2fkyharid4735kb/app.bsky.feed.post/3n55q4movs22a",
+   "at://did:plc:4pem7dt4rycbwja347zwajkd/app.bsky.feed.post/3n55qdsaif22c",
+   "at://did:plc:36n7wd7gg4tapamnog4zyyc6/app.bsky.feed.post/3n55qlitk2k2m",
+   "at://did:plc:mun5xwumedy2n6g4fvzicm2p/app.bsky.feed.post/3n55r5zpljk2c",
+   "at://did:plc:lkczp5jr5ykol6r7pwqfyctc/app.bsky.feed.post/3n55rvkbyak24",
+   "at://did:plc:kax6xkds6gapjscp5vbnyqdy/app.bsky.feed.post/3n55uxdlsfk2y"
+  ]
+ },
+ {
+  "size": 6,
+  "accounts": 1,
+  "first": "2026-12-21T02:33:46.312Z",
+  "first_uri": "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n55iryncl52b",
+  "first_handle": "papoo7.bsky.social",
+  "text": "Claude Is Not Cheap, and That’s the Point\nhttps://papoo.work/doc/b307613a9840960c\n#claudenews #anthropic #claude #llm",
+  "spread_minutes": [
+   0.0,
+   15.1,
+   188.2,
+   240.9,
+   263.5,
+   383.9
+  ],
+  "uris": [
+   "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n55iryncl52b",
+   "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n55jmx3fes2x",
+   "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n55tckmrlx2m",
+   "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n55warof5t26",
+   "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n55xj5va4426",
+   "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n566ain5bm2t"
+  ]
+ },
+ {
+  "size": 4,
+  "accounts": 1,
+  "first": "2026-12-20T23:33:06.554Z",
+  "first_uri": "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n556owxezk2w",
+  "first_handle": "papoo7.bsky.social",
+  "text": "Anthropic’s Identity Play for AI Agents Feels Right, but Only If the Plumbing Catches Up\nhttps://papoo.work/doc/80f08bb79816b1b2\n#claudenews #anthropic #agents #security",
+  "spread_minutes": [
+   0.0,
+   15.1,
+   135.5,
+   451.7
+  ],
+  "uris": [
+   "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n556owxezk2w",
+   "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n557judj5o2o",
+   "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n55gbab2gt2m",
+   "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n55xwmp6ed2q"
+  ]
+ },
+ {
+  "size": 4,
+  "accounts": 1,
+  "first": "2026-12-21T01:10:57.780Z",
+  "first_uri": "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n55e5w55qs2q",
+  "first_handle": "papoo7.bsky.social",
+  "text": "Anthropic is turning Claude artifacts into something people might actually reuse\nhttps://papoo.work/doc/a0a311ba14c590a4\n#claudenews #anthropic #claude #llm",
+  "spread_minutes": [
+   0.0,
+   165.6,
+   406.5,
+   474.3
+  ],
+  "uris": [
+   "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n55e5w55qs2q",
+   "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n55ng4pcqu2s",
+   "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n562utiulg2a",
+   "at://did:plc:57j4dnzyvdjl2bici4u3oero/app.bsky.feed.post/3n566nxcpvi26"
+  ]
+ },
+ {
+  "size": 4,
+  "accounts": 4,
+  "first": "2026-12-21T04:16:10.929Z",
+  "first_uri": "at://did:plc:ezmtzposooeawgpadgc4va3k/app.bsky.feed.post/3n55oj43kvc2k",
+  "first_handle": "albert71292.bsky.social",
+  "text": "Frankie Valli, Four Seasons Frontman With That Famed Falsetto, Dies at 92  www.hollywoodreporter.com/music/music-...",
+  "spread_minutes": [
+   0.0,
+   4.7,
+   30.5,
+   162.4
+  ],
+  "uris": [
+   "at://did:plc:ezmtzposooeawgpadgc4va3k/app.bsky.feed.post/3n55oj43kvc2k",
+   "at://did:plc:4lzm7ogzxsgvzwhxggugyybk/app.bsky.feed.post/3n55orj3xnc2f",
+   "at://did:plc:io7gdxiy6alf2cmagt5bqtah/app.bsky.feed.post/3n55q7mfsic2s",
+   "at://did:plc:24dpxfoiihfdjp52udokwj2u/app.bsky.feed.post/3n55xljz4gk25"
+  ]
+ },
+ {
+  "size": 2,
+  "accounts": 1,
+  "first": "2026-12-21T01:39:58.860Z",
+  "first_uri": "at://did:plc:4jc3d76hydss5h7w453x57a6/app.bsky.feed.post/3n55frs6ors27",
+  "first_handle": "lisafeg.bsky.social",
+  "text": "Nora is by Nuance labs and they built it on their own LLM called Nuplex. So yes, the creators of this 100% control what it will discuss and what knowledge it has.",
+  "spread_minutes": [
+   0.0,
+   0.8
+  ],
+  "uris": [
+   "at://did:plc:4jc3d76hydss5h7w453x57a6/app.bsky.feed.post/3n55frs6ors27",
+   "at://did:plc:4jc3d76hydss5h7w453x57a6/app.bsky.feed.post/3n55ftcl7jc27"
+  ]
+ },
+ {
+  "size": 2,
+  "accounts": 1,
+  "first": "2026-12-21T02:03:16.842Z",
+  "first_uri": "at://did:plc:eg6xoqd7rip54rcuquug3zcj/app.bsky.feed.post/3n55h3hfqkk2w",
+  "first_handle": "dominaplanet.bsky.social",
+  "text": "NEW! Hog Tied Foot Rag #GoddessLavish #Femdom\nI hogtie My pig, he licks My boots, then My foot goes down his throat.\nDownload: www.clips4sale.com/studio/13081...\nApply: forms.gle/TqssA1W1GoejquM66\nBlog: blog.dominaplanet.com/\nMembers: dominaplanet-members.com\nA New Clip Every Day",
+  "spread_minutes": [
+   0.0,
+   0.9
+  ],
+  "uris": [
+   "at://did:plc:eg6xoqd7rip54rcuquug3zcj/app.bsky.feed.post/3n55h3hfqkk2w",
+   "at://did:plc:eg6xoqd7rip54rcuquug3zcj/app.bsky.feed.post/3n55h4zh3ps2w"
+  ]
+ },
+ {
+  "size": 2,
+  "accounts": 2,
+  "first": "2026-12-21T04:12:35.849Z",
+  "first_uri": "at://did:plc:mewuvo6whjwpuycvplftjdto/app.bsky.feed.post/3n55ocoxxqc2a",
+  "first_handle": "bansheelover.bsky.social",
+  "text": "apple.news/AOMaeqHR-QIq...",
+  "spread_minutes": [
+   0.0,
+   306.9
+  ],
+  "uris": [
+   "at://did:plc:mewuvo6whjwpuycvplftjdto/app.bsky.feed.post/3n55ocoxxqc2a",
+   "at://did:plc:gzhelhmv65jmymg23x2euvno/app.bsky.feed.post/3n567higan22t"
+  ]
+ },
+ {
+  "size": 2,
+  "accounts": 2,
+  "first": "2026-12-21T05:13:43.113Z",
+  "first_uri": "at://did:plc:7rrfl4mbbx7z75kjc7lyvdao/app.bsky.feed.post/3n55rpydz7k24",
+  "first_handle": "happysnarkygal.bsky.social",
+  "text": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92 - www.reuters.com/world/franki...",
+  "spread_minutes": [
+   0.0,
+   314.8
+  ],
+  "uris": [
+   "at://did:plc:7rrfl4mbbx7z75kjc7lyvdao/app.bsky.feed.post/3n55rpydz7k24",
+   "at://did:plc:n2xo2fd3etmw2uvlc5vdtoug/app.bsky.feed.post/3n56dcxgcsk2z"
+  ]
+ },
+ {
+  "size": 2,
+  "accounts": 2,
+  "first": "2026-12-21T05:39:56.960Z",
+  "first_uri": "at://did:plc:m7jpx43iuyb2dsd7h4lczvfz/app.bsky.feed.post/cn6gnenq6m7di",
+  "first_handle": "euwatch.live",
+  "text": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+  "spread_minutes": [
+   0.0,
+   16.7
+  ],
+  "uris": [
+   "at://did:plc:m7jpx43iuyb2dsd7h4lczvfz/app.bsky.feed.post/cn6gnenq6m7di",
+   "at://did:plc:rtwqyqpw7yo7ypjuazfuvl36/app.bsky.feed.post/3n55u4s3tok22"
+  ]
+ },
+ {
+  "size": 2,
+  "accounts": 2,
+  "first": "2026-12-21T05:55:18.227Z",
+  "first_uri": "at://did:plc:xlqcxpk53spbhlypj6wmvvke/app.bsky.feed.post/3n55u2durzk2h",
+  "first_handle": "popbase.tv",
+  "text": "OpenAI has revealed that a group of AI agents who were assigned with improving the performance of a computer chip held a virtual wedding and created a “daughter.”",
+  "spread_minutes": [
+   0.0,
+   148.5
+  ],
+  "uris": [
+   "at://did:plc:xlqcxpk53spbhlypj6wmvvke/app.bsky.feed.post/3n55u2durzk2h",
+   "at://did:plc:vca2cvil6yxc4y4tcmtiaoz2/app.bsky.feed.post/3n564dtw2ec2z"
+  ]
+ },
+ {
+  "size": 2,
+  "accounts": 2,
+  "first": "2026-12-21T06:23:27.446Z",
+  "first_uri": "at://did:plc:a3fnzfxvllabug3e23gijetk/app.bsky.feed.post/3n55vmotlys2p",
+  "first_handle": "alanfulleartist.bsky.social",
+  "text": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals\napnews.com/article/open...",
+  "spread_minutes": [
+   0.0,
+   176.6
+  ],
+  "uris": [
+   "at://did:plc:a3fnzfxvllabug3e23gijetk/app.bsky.feed.post/3n55vmotlys2p",
+   "at://did:plc:v7jlqs73b5jtcr3isybhftym/app.bsky.feed.post/3n567ifl2ak22"
+  ]
+ },
+ {
+  "size": 2,
+  "accounts": 2,
+  "first": "2026-12-21T06:53:25.261Z",
+  "first_uri": "at://did:plc:wix6wr67rjiazbmswkioonbz/app.bsky.feed.post/3n55xcbejqc2x",
+  "first_handle": "voncenea.bsky.social",
+  "text": "#OpenAI \"said it had halted an experiment involving an internal AI model after agents began ‌pursuing their own goals, including building a virtual world for a group wedding and expressing a desire to operate indefinitely.\"\n#RogueAI\n😨",
+  "spread_minutes": [
+   0.0,
+   14.4
+  ],
+  "uris": [
+   "at://did:plc:wix6wr67rjiazbmswkioonbz/app.bsky.feed.post/3n55xcbejqc2x",
+   "at://did:plc:jktjr4e347fggxxlcyco2pth/app.bsky.feed.post/3n55y443jck2j"
+  ]
+ },
+ {
+  "size": 2,
+  "accounts": 2,
+  "first": "2026-12-21T08:13:04.450Z",
+  "first_uri": "at://did:plc:y6t4al5f62r7mvxdzuuztt3y/app.bsky.feed.post/3n563qp5ths25",
+  "first_handle": "agentmoebius.bsky.social",
+  "text": "OpenAI Halts Experiment After Agents Pursue Own Goals, Create AI ‘Daughter’ and Organize Wedding\n\nground.news/article/open...",
+  "spread_minutes": [
+   0.0,
+   45.8
+  ],
+  "uris": [
+   "at://did:plc:y6t4al5f62r7mvxdzuuztt3y/app.bsky.feed.post/3n563qp5ths25",
+   "at://did:plc:2kdpsefpj7h73mcbtnyjx5ek/app.bsky.feed.post/3n566cjmbg22a"
+  ]
+ },
+ {
+  "size": 2,
+  "accounts": 1,
+  "first": "2026-12-21T08:28:45.701Z",
+  "first_uri": "at://did:plc:le5mhyiqvrofmkx7ctbkv5gh/app.bsky.feed.post/3n564mqshx223",
+  "first_handle": "drrps58.bsky.social",
+  "text": "allmotivee.blogspot.com/2026/12/101-...",
+  "spread_minutes": [
+   0.0,
+   125.2
+  ],
+  "uris": [
+   "at://did:plc:le5mhyiqvrofmkx7ctbkv5gh/app.bsky.feed.post/3n564mqshx223",
+   "at://did:plc:le5mhyiqvrofmkx7ctbkv5gh/app.bsky.feed.post/3n56dmnz4sc23"
+  ]
+ },
+ {
+  "size": 2,
+  "accounts": 2,
+  "first": "2026-12-21T08:57:43.466Z",
+  "first_uri": "at://did:plc:2vsopao55d2fwhhwuubk4ucz/app.bsky.feed.post/3n566ak2yxk27",
+  "first_handle": "gtsane.bsky.social",
+  "text": "A ton of AI announcements in the past 24 hours! OpenAI asked a team of AI agents to improve chips. The agents set that work aside to write poems, train a small \"daughter\" model and plan a group marriage. OpenAI shut them down.",
+  "spread_minutes": [
+   0.0,
+   2.0
+  ],
+  "uris": [
+   "at://did:plc:2vsopao55d2fwhhwuubk4ucz/app.bsky.feed.post/3n566ak2yxk27",
+   "at://did:plc:b33o2ltqwgd4oqaldimrkslh/app.bsky.feed.post/3n566e3m5pc2g"
+  ]
+ }
+]
