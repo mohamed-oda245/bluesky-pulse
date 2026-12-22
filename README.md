@@ -112,3 +112,8 @@ and the Jaccard histogram, so the prose can be checked against the data.
 - `analysis.py` — corpus statistics and the figure; writes `summary.json`, `audit.png`
 - `posts.jsonl` — 1,478 posts: uri, did, handle, timestamps, text, langs, counts, matched query
 - `slices.json` — the per-slice completeness record behind the coverage claim
+## Licence
+
+MIT, Copyright (c) 2026 Mohamed Ouda. See `LICENSE`. That covers the code, not the data.
+
+The posts committed here (`posts.jsonl`, `pairs.jsonl` and the derived files) remain the work of their authors on Bluesky. They are in this repo as the evidence behind the analysis, not as something this repo can license.
