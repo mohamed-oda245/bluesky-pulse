@@ -107,7 +107,7 @@ python3 collect.py 12 15  # 12 hours back, 15-minute slices
 `summary.json` holds every number in the table, plus the top-engagement posts
 and the Jaccard histogram, so the prose can be checked against the data.
 
-Checked on 23 December 2026: a fresh clone plus `pip install numpy matplotlib` and `python analysis.py` regenerated `summary.json` and `audit.png` with no diff. `.github/workflows/reproduce.yml` now does that on every push and fails if any committed output drifts.
+Checked on 23 December 2026: a fresh clone plus `pip install numpy matplotlib` and `python analysis.py` regenerated `summary.json` with no diff. `.github/workflows/reproduce.yml` does that on every push and fails if the numbers drift. `audit.png` is redrawn as well, but its bytes depend on the matplotlib version, so the workflow does not compare it.
 
 ## Files
 
