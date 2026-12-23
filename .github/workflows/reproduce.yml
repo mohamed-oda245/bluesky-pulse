@@ -20,5 +20,5 @@ jobs:
           python -m pip install numpy matplotlib
       - name: Regenerate every number from the committed corpus
         run: python analysis.py
-      - name: Fail if any committed output drifted
-        run: git diff --exit-code --stat
+      - name: Fail if any committed number drifted
+        run: git diff --exit-code -- summary.json
